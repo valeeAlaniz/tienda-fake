@@ -1,36 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# NovaStore - Trabajo Práctico N° 1 y N° 2
 
-## Getting Started
+## Descripción del Proyecto
+E-commerce de indumentaria ("NovaStore") desarrollado con **Next.js (App Router)** y **Tailwind CSS**, utilizando exclusivamente JavaScript puro. 
 
-First, run the development server:
+El proyecto cumple con la arquitectura multinivel de rutas y componentes:
+- **Rutas y Layouts:** Implementación de rutas base (`/`, `/productos`, `/carrito`), rutas dinámicas (`/productos/[id]`) para el detalle de cada producto y rutas anidadas con layout compartido (`/perfil/ajustes`).
+- **Renderizado Híbrido:** Uso de Server Components para la obtención de datos y Client Components para la interactividad.
+- **Estado Global y Persistencia:** Gestión del carrito de compras mediante **React Context API**, con persistencia de datos en el **LocalStorage** del navegador.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## API Externa Integrada
+- [FakeStore API](https://fakestoreapi.com/): Consumida mediante `fetch` en un Server Component para obtener de forma dinámica el catálogo de productos, categorías, imágenes y precios en tiempo real.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Datos del Equipo
+- **Integrantes:**
+  - Valentina Alaniz
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Instrucciones para correr el proyecto en local
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clonar el repositorio:**
+   ```bash
+   git clone <enlace-de-tu-repositorio>
+   cd mi-tienda
